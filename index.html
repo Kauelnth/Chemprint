@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ChemPrint</title>
+<link rel="icon" type="image/png" href="1Logo.jpeg">
+
+<style>
+:root{
+  --offwhite: #F5F3EE;
+  --verde: #1F5C47;
+  --verde2: #174837;
+  --texto: #2b2b2b;
+}
+
+body{
+  margin:0;
+  font-family: Arial, sans-serif;
+  background: var(--offwhite);
+  color: var(--verde);
+  scroll-behavior:smooth;
+}
+
+/* Menu */
+.menu{
+  position: fixed;
+  top: 30px;
+  right: 30px;
+  display:flex;
+  gap:12px;
+  z-index:10;
+}
+
+.menu a{
+  text-decoration:none;
+}
+
+.menu button{
+  padding:10px 18px;
+  border:2px solid var(--verde);
+  background:transparent;
+  color:var(--verde);
+  border-radius:10px;
+  cursor:pointer;
+  font-weight:bold;
+  display:flex;
+  align-items:center;
+  gap:8px;
+  transition:0.3s ease;
+}
+
+.menu button:hover{
+  background:var(--verde);
+  color:var(--offwhite);
+}
+
+.insta img{
+  width:18px;
+  height:18px;
+}
+
+/* Hero */
+.hero{
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:20px;
+}
+
+.hero-logo{
+  width:170px;
+  margin-bottom:25px;
+}
+
+h1{
+  font-size:42px;
+  margin-bottom:15px;
+}
+
+p{
+  font-size:18px;
+  color:var(--texto);
+  max-width:700px;
+  line-height:1.6;
+  margin: 0 auto;
+}
+
+/* Produtos */
+#produtos{
+  padding:120px 40px;
+  background:white;
+  text-align:center;
+}
+
+#produtos h1{
+  color:var(--verde);
+}
+
+/* Catálogo estilo vitrine */
+.catalogo{
+  margin-top:50px;
+  display:grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap:28px;
+  max-width:1100px;
+  margin-left:auto;
+  margin-right:auto;
+}
+
+.card{
+  background:transparent;
+  border-radius:18px;
+  overflow:hidden;
+  text-align:center;
+  transition:0.25s ease;
+}
+
+.card:hover{
+  transform:translateY(-6px) scale(1.01);
+}
+
+.card img{
+  width:100%;
+  height:260px;
+  object-fit:cover;
+  border-radius:18px;
+  box-shadow:0 8px 22px rgba(0,0,0,0.12);
+}
+
+.card h3{
+  margin-top:12px;
+  font-size:18px;
+  color:var(--verde);
+  font-weight:bold;
+}
+
+/* WhatsApp */
+.whatsapp{
+  position:fixed;
+  bottom:30px;
+  right:30px;
+  width:70px;
+  height:70px;
+  background:#25D366;
+  border-radius:50%;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  box-shadow:0px 6px 18px rgba(0,0,0,0.2);
+  transition:0.3s ease;
+}
+
+.whatsapp:hover{
+  transform:scale(1.08);
+}
+
+.whatsapp img{
+  width:40px;
+  height:40px;
+}
+
+/* Responsivo */
+@media(max-width:768px){
+  h1{ font-size:32px; }
+  .hero-logo{ width:140px; }
+  #produtos{ padding:110px 18px; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Menu -->
+<div class="menu">
+  <a href="https://www.instagram.com/chemprintt/" target="_blank">
+    <button class="insta">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram">
+      Instagram
+    </button>
+  </a>
+
+  <a href="#produtos">
+    <button>Produtos</button>
+  </a>
+</div>
+
+<!-- Hero -->
+<section class="hero">
+  <img src="1Logo-removebg-preview.png" alt="Logo ChemPrint" class="hero-logo">
+
+  <h1>Bem-vindo à ChemPrint</h1>
+
+  <p>
+    Um comércio de Impressões 3D com foco em qualidade e personalização.
+    Transformamos suas ideias em peças reais, para uso, presente ou projeto.
+  </p>
+</section>
+
+<!-- Produtos -->
+<section id="produtos">
+  <h1>Nossos Produtos</h1>
+  <p>Conheça nossas impressões com qualidade e personalidade.</p>
+
+  <div class="catalogo">
+
+    <div class="card">
+      <img src="Oculosmeme.jpg">
+      <h3>Óculos Meme</h3>
+    </div>
+
+    <div class="card">
+      <img src="076f5090-c488-4afc-ac03-8694f31a8566_mini.jpg">
+      <h3>Porta Joias</h3>
+    </div>
+
+    <div class="card">
+      <img src="82d4eea8-69d4-4d3e-a970-87abb92f1142_mini.jpg">
+      <h3>Vaso decorativo</h3>
+    </div>
+
+    <div class="card">
+      <img src="35957eb2-79e2-47fa-b1d3-0d71621bd5b1_mini.jpg">
+      <h3>Placa Casal</h3>
+    </div>
+
+    <div class="card">
+      <img src="Biscoito_mini.jpg">
+      <h3>Biscoito Shrek</h3>
+    </div>
+
+    <div class="card">
+      <img src="Dinossauro Croche_1_mini.jpg">
+      <h3>Dinossauro Croche</h3>
+    </div>
+
+    <div class="card">
+      <img src="Dragao rosa 3 _mini.jpg">
+      <h3>Dragão Articulado </h3>
+    </div>
+
+    <div class="card">
+      <img src="Erlen 1 _mini.jpg">
+      <h3>Erlenmeyer Articulado</h3>
+    </div>
+
+    <div class="card">
+      <img src="IMG_4428_mini.jpg">
+      <h3>Dinossauro Articulado</h3>
+    </div>
+
+    <div class="card">
+      <img src="IMG_4519_mini.jpg">
+      <h3>Árvore de Natal</h3>
+    </div>
+
+    <div class="card">
+      <img src="IMG_4525_mini.jpg">
+      <h3>Porta Canetas de Cachorro</h3>
+    </div>
+
+    <div class="card">
+      <img src="IMG_4528_mini.jpg">
+      <h3>Gato Articulado</h3>
+    </div>
+
+    <div class="card">
+      <img src="IMG_4530_mini.jpg ">
+      <h3>Nossa Senhora do Silêncio</h3>
+    </div>
+
+     <div class="card">
+      <img src="IMG_4534_mini.jpg">
+      <h3>Presépio Sagrada Família</h3>
+    </div>
+    
+     <div class="card">
+      <img src="IMG_4544_mini.jpg">
+      <h3>Neurônio</h3>
+    </div>
+
+     <div class="card">
+      <img src="IMG_4548_mini.jpg">
+      <h3>Árvore Texturizada</h3>
+    </div>
+
+     <div class="card">
+      <img src="IMG_4551_mini.jpg">
+      <h3>Anjo</h3>
+    </div>
+
+     <div class="card">
+      <img src="IMG_4552_mini.jpg">
+      <h3>Rena</h3>
+    </div>
+
+     <div class="card">
+      <img src="IMG_4555_mini.jpg">
+      <h3>Placa Decorativa de Natal</h3>
+    </div>
+
+     <div class="card">
+      <img src="IMG_4560_mini.jpg">
+      <h3>Coleção de Natal</h3>
+    </div>
+    
+     <div class="card">
+      <img src="IMG_8684_mini.jpg">
+      <h3>Bola de Natal</h3>
+    </div>
+
+     <div class="card">
+      <img src="IMG_8788_mini.jpg">
+      <h3>Porta Canetas Capivara </h3>
+    </div>
+
+     <div class="card">
+      <img src="IMG_8790_mini.jpg">
+      <h3>Marca pagínas Meme</h3>
+    </div>
+    
+     <div class="card">
+      <img src="IMG_9029_mini.jpg">
+      <h3>Árvore Articulada </h3>
+    </div>
+
+     <div class="card">
+      <img src="IMG_9031_mini.jpg">
+      <h3>Árvore Decorativa</h3>
+    </div>
+
+    <div class="card">
+      <img src="IMG_9032_mini.jpg">
+      <h3>Escultura da Virgem Maria</h3>
+    </div>
+    
+    <div class="card">
+      <img src="IMG_9035_mini.jpg">
+      <h3>Flor Decorativa</h3>
+    </div>
+
+    <div class="card">
+      <img src="Sapo_mini.jpg">
+      <h3>Sapo</h3>
+    </div>
+
+    <div class="card">
+      <img src="vaso preto 1 _mini.jpg">
+      <h3>Vaso Decorativo</h3>
+    </div>
+
+  </div>
+</section>
+
+<!-- WhatsApp -->
+<a href="https://wa.me/5511996728168?text=Olá,%20quero%20um%20orçamento%20de%20impressão%203D!"
+   target="_blank"
+   class="whatsapp">
+   <img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/WhatsApp_icon.png">
+</a>
+
+</body>
+</html>
